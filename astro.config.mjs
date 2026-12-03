@@ -142,6 +142,18 @@ export default defineConfig({
 
 				{
 
+					label: 'Quests',
+
+					items: [
+
+						{ label: 'JCS: A Bridge of Friends', slug: 'quests/a-bridge-of-friends' }
+
+					],
+
+				},
+
+				{
+
 					label: 'Features',
 
 					items: [
@@ -182,17 +194,6 @@ export default defineConfig({
 
 				},
 
-				{
-
-					label: 'Quests',
-
-					items: [
-
-						{ label: 'JCS: A Bridge of Friends', slug: 'quests/a-bridge-of-friends' }
-
-					],
-
-				},
 
 			],
 
