@@ -39,7 +39,8 @@
         "features/achievements",
         "features/customfoods",
         "features/bosses",
-        "features/pets"
+        "features/pets",
+        "features/jcs"
       ]
     }
   ]

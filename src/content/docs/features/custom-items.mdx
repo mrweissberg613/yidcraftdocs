@@ -32,6 +32,49 @@ These items are **exclusive** to the Rosh Hashana 2026 event. They are not part 
   }}
 />
 
+### Chanukah
+
+Foods fried in oil, for the miracle of the oil. Sufganiyot are Borei minei mezonos, and they are not pas, because the dough is fried, not baked. Latkes are Borei pri ha'adamah. Chocolate gelt is Shehakol.
+
+<CraftingTable
+  grid={[
+    null,         { id: "wheat" },         null,
+    { id: "wheat" }, { id: "sweet_berries" }, { id: "wheat" },
+    null,         { id: "sugar" },         null,
+  ]}
+  result={{ id: "sufganiyot", count: 2 }}
+  items={{
+    wheat: { name: "Wheat" },
+    sweet_berries: { name: "Sweet Berries" },
+    sugar: { name: "Sugar" },
+    sufganiyot: { name: "Sufganiyot", lore: ["A fried jelly donut,", "dusted with powdered sugar."] },
+  }}
+/>
+
+<CraftingTable
+  grid={[
+    { id: "potato" }, { id: "egg" }, null,
+    null,             null,          null,
+    null,             null,          null,
+  ]}
+  result={{ id: "latkes", count: 2 }}
+  items={{
+    potato: { name: "Potato" },
+    egg: { name: "Egg" },
+    latkes: { name: "Latkes", lore: ["Crispy potato pancakes,", "fried in oil for the miracle."] },
+  }}
+/>
+
+Reb Berel the baker also sells sufganiyot and latkes. Chocolate gelt is not crafted or sold: it is the currency of the Chanukah event.
+
+<CraftingTable
+  title="Chanukah event"
+  result={{ id: "chocolate_gelt" }}
+  items={{
+    chocolate_gelt: { name: "Chocolate Gelt", lore: ["Gold-wrapped chocolate coins", "for the nights of Chanukah."] },
+  }}
+/>
+
 ### Matzah
 
 <CraftingTable

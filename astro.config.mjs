@@ -176,7 +176,9 @@ export default defineConfig({
 
 						{ label: 'Boss Hunting', slug: 'features/bosses' },
 
-						{ label: 'Pets', slug: 'features/pets' }
+						{ label: 'Pets', slug: 'features/pets' },
+
+						{ label: 'JCS and A Bridge of Friends', slug: 'features/jcs' }
 
 					],
 
