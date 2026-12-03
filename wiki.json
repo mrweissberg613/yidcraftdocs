@@ -39,8 +39,13 @@
         "features/achievements",
         "features/customfoods",
         "features/bosses",
-        "features/pets",
-        "features/jcs"
+        "features/pets"
+      ]
+    },
+    {
+      "label": "Quests",
+      "pages": [
+        "quests/a-bridge-of-friends"
       ]
     }
   ]

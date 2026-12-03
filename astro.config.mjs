@@ -176,9 +176,19 @@ export default defineConfig({
 
 						{ label: 'Boss Hunting', slug: 'features/bosses' },
 
-						{ label: 'Pets', slug: 'features/pets' },
+						{ label: 'Pets', slug: 'features/pets' }
 
-						{ label: 'JCS and A Bridge of Friends', slug: 'features/jcs' }
+					],
+
+				},
+
+				{
+
+					label: 'Quests',
+
+					items: [
+
+						{ label: 'A Bridge of Friends (JCS)', slug: 'quests/a-bridge-of-friends' }
 
 					],
 
