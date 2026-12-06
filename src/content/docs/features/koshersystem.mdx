@@ -57,7 +57,21 @@ Beef, mutton, and chicken only earn points when the animal was shechted. Meat fr
 
 You need **Hilchos Shechita**, which you already have, and a **Shechita Knife**. Craft it in a 3x3 crafting grid: iron sword, wheat, and bone vertically in the middle column.
 
-<img src="/assets/kniferecipe.png" alt="Crafting recipe for the Shechita Knife" width="400" height="400" />
+**When enchanting the only enchantments that will work are unbreaking and sharpness any other enchantments you try to put on will result with one of those**
+<CraftingTable
+  grid={[
+    null, { id: "iron_sword" }, null,
+    null, { id: "wheat" },      null,
+    null, { id: "bone" },       null,
+  ]}
+  result={{ id: "shechita_knife" }}
+  items={{
+    iron_sword: { name: "Iron Sword" },
+    wheat: { name: "Wheat" },
+    bone: { name: "Bone" },
+    shechita_knife: { name: "Shechita Knife", lore: ["Used for kosher slaughter"] },
+  }}
+/>
 
 Hold the knife in your main hand and use it to kill a cow, mooshroom, sheep, goat, or chicken. Pigs and rabbits never work, and the knife will tell you why. Leather, wool, feathers, bones, and Looting drops still work normally.
 
@@ -147,20 +161,7 @@ You can remove a mikveh you built. You cannot remove anyone else's, including th
 
 **Bishul** is a special enchantment for the Shechita Knife. Combine a Bishul book with the knife in an anvil. The anvil costs XP levels.
 
-<CraftingTable
-  grid={[
-    null, { id: "iron_sword" }, null,
-    null, { id: "wheat" },      null,
-    null, { id: "bone" },       null,
-  ]}
-  result={{ id: "shechita_knife" }}
-  items={{
-    iron_sword: { name: "Iron Sword" },
-    wheat: { name: "Wheat" },
-    bone: { name: "Bone" },
-    shechita_knife: { name: "Shechita Knife", lore: ["Used for kosher slaughter"] },
-  }}
-/>
+
 
 A knife with Bishul drops meat already cooked. The kosher marking carries over, so the result is the same as slaughtering the animal and then smelting the raw meat. You can eat the drop right away and earn the normal cooked-meat points.
 

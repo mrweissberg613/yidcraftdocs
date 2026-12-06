@@ -21,3 +21,6 @@ pnpm-debug.log*
 .DS_Store
 
 .vercel/
+
+# local tools (not part of the site)
+copy-vanilla-icons.py

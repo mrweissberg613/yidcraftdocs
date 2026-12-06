@@ -1,6 +1,6 @@
 ---
 title: Custom Items and Recipes
-description: Every custom YidCraft item, with its recipe or where to get it. Foods, wine and grapes, kippahs and hats, tools, blocks and furniture.
+description: Every custom YidCraft item, with its recipe or where to get it. Holiday items, foods, wine and grapes, kippahs and hats, tools, blocks and furniture.
 ---
 
 import CraftingTable from '../../../components/CraftingTable.jsx';
@@ -9,12 +9,13 @@ Every custom item is on this page. Hover over any slot to see the item's name an
 
 Tefillin, tzitzis, the Chai necklace and Shabbos candles have their own page: [Tefillin, Tzitzis and Mivtzoim](/features/mitzvos/).
 
-## Foods
+## Holiday Items
 
-Each custom food counts as kosher prepared food and earns Kosher Points after you join the challenge with `/kosher keep`, so these recipes are worth learning early.
+Items from YidCraft's holiday events. To see how to play the Chanukah games and claim your daily gift, go to [Chanukah Update](/features/chanukah/).
 
 ### Rosh Hashana
-These items are **exclusive** to the Rosh Hashana 2026 event. They are not part of the regular recipes above.
+
+These items are **exclusive** to the Rosh Hashana 2026 event.
 
 <CraftingTable
   title="Exclusive: Rosh Hashana 2026"
@@ -36,6 +37,10 @@ These items are **exclusive** to the Rosh Hashana 2026 event. They are not part 
 
 Foods fried in oil, for the miracle of the oil. Sufganiyot are Borei minei mezonos, and they are not pas, because the dough is fried, not baked. Latkes are Borei pri ha'adamah. Chocolate gelt is Shehakol.
 
+Like other custom foods, they count as kosher prepared food and earn Kosher Points after you join the challenge with `/kosher keep`.
+
+#### Sufganiyot
+
 <CraftingTable
   grid={[
     null,         { id: "wheat" },         null,
@@ -51,6 +56,8 @@ Foods fried in oil, for the miracle of the oil. Sufganiyot are Borei minei mezon
   }}
 />
 
+#### Latkes
+
 <CraftingTable
   grid={[
     { id: "potato" }, { id: "egg" }, null,
@@ -65,7 +72,11 @@ Foods fried in oil, for the miracle of the oil. Sufganiyot are Borei minei mezon
   }}
 />
 
-Reb Berel the baker also sells sufganiyot and latkes. Chocolate gelt is not crafted or sold: it is the currency of the Chanukah event.
+You can also buy sufganiyot and latkes at the Chanukah Shop in the Judaica Store.
+
+#### Chocolate Gelt
+
+Chocolate gelt is the currency of the Chanukah event. It is not crafted. You can get it from the daily gift, by playing Gelt Catch and Latke Rush, or by buying it with shekels.
 
 <CraftingTable
   title="Chanukah event"
@@ -74,6 +85,68 @@ Reb Berel the baker also sells sufganiyot and latkes. Chocolate gelt is not craf
     chocolate_gelt: { name: "Chocolate Gelt", lore: ["Gold-wrapped chocolate coins", "for the nights of Chanukah."] },
   }}
 />
+
+#### Menorah
+
+Gold ingots in the shape of a menorah.
+
+<CraftingTable
+  grid={[
+    { id: "gold_ingot" }, null,             { id: "gold_ingot" },
+    { id: "gold_ingot" }, { id: "gold_ingot" }, { id: "gold_ingot" },
+    null,                 { id: "gold_ingot" }, null,
+  ]}
+  result={{ id: "menorah" }}
+  items={{
+    gold_ingot: { name: "Gold Ingot" },
+    menorah: {
+      name: "Chanukah Menorah",
+      lore: [
+        "On the nights of Chanukah, after dark,",
+        "right click the top of a block to light it.",
+        "One more light each night, added from the right.",
+      ],
+    },
+  }}
+/>
+
+**How to light it:**
+
+1. **Place it** on the ground. You can break it like any block to pick it up again.
+2. **Click it** to see which night of Chanukah you are lighting. The night is based on **New York time**, so it changes for everyone at the same moment.
+3. **Light the candles with a flint and steel.** Click the bracha in chat to say it first.
+4. **Light all the candles for that night** with the flint and steel.
+5. When you finish, you get **Chocolate Gelt** and your menorah stays **lit**.
+
+#### Dreidel
+
+A spinning top for the nights of Chanukah. Place it down, click it, bet some chocolate gelt and spin.
+
+<CraftingTable
+  title="Chanukah event"
+  result={{ id: "dreidel" }}
+  items={{
+    dreidel: { name: "Dreidel" },
+  }}
+/>
+
+**How to play:**
+
+1. **Place the dreidel** on the ground.
+2. **Click it** and choose **Spin it**.
+3. **Pick how much chocolate gelt to bet.**
+4. The dreidel spins and lands on a letter: **Nun**, **Gimel**, **Hey** or **Shin**.
+
+{/* TODO: how to get the dreidel (shop price or recipe) */}
+{/* TODO: what each letter pays out */}
+{/* TODO: bet amounts */}
+{/* TODO: how to leave it, destroy it or change its pose */}
+
+## Foods
+
+Each custom food counts as kosher prepared food and earns Kosher Points after you join the challenge with `/kosher keep`, so these recipes are worth learning early.
+
+Holiday foods, like the Rosh Hashana and Chanukah foods, are in [Holiday Items](#holiday-items).
 
 ### Matzah
 
@@ -315,7 +388,7 @@ Four strings and white wool.
   }}
 />
 
-**​Tzitzis on armor:** any chestplate or leggings and a tallis katan.
+**Tzitzis on armor:** any chestplate or leggings and a tallis katan.
 
 <CraftingTable
   grid={[
@@ -492,6 +565,7 @@ On Bedrock they look the same on your head, and the helmet versions show their m
 ## Tools
 
 ### Shechita Knife
+**When enchanting the only enchantments that will work are unbreaking and sharpness any other enchantments you try to put on will result with one of those**
 
 <CraftingTable
   grid={[

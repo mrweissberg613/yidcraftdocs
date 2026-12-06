@@ -159,6 +159,7 @@ export default defineConfig({
 					items: [
 
 						{ label: 'Intro', slug: 'features/intro' },
+						{ label: 'Chanukah', slug: 'features/chanukah' },
 
 						{ label: 'The Town', slug: 'features/town' },
 
